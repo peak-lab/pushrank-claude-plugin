@@ -29,6 +29,15 @@ In Claude Code:
 
 A Pushrank account is required. Create one at [pushrank.io](https://pushrank.io).
 
+## AI-generated content
+
+Claude does not write the articles. When you ask for an article, Claude sends your request (brief,
+target keyword, project) to Pushrank, and Pushrank's generation pipeline writes the article with
+third-party large language models from providers such as OpenAI, Anthropic and Google. Pushrank
+(TECHINS8 SAS) runs that pipeline on its own servers and chooses the models. Page reanalyses, project
+context and business profile suggestions are produced the same way. What comes back to Claude is the
+output of those models, checked by the Pushrank quality gate.
+
 ## Safety
 
 Every tool that writes (generation, publishing, edits, keyword changes, credit-metered analysis) asks
