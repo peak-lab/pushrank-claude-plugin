@@ -40,9 +40,11 @@ output of those models, checked by the Pushrank quality gate.
 
 ## Safety
 
-Every tool that writes (generation, publishing, edits, keyword changes, credit-metered analysis) asks
-for your explicit confirmation first, and most show a preview before applying. Publishing never
-bypasses the Pushrank quality gate unless you explicitly acknowledge the override.
+Most tools that write (article edits, keywords, business profile, CMS settings, publishing schedule) show
+a preview first and apply only after you confirm it. Article generation, publication and paid page
+reanalysis run only after your explicit confirmation. Updating the status of an SEO opportunity applies
+directly when you ask for it. Publishing never bypasses the Pushrank quality gate unless you explicitly
+acknowledge the override.
 
 ## Data
 
