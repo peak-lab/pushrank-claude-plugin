@@ -16,11 +16,11 @@ connected from the Pushrank dashboard, not from the chat: give the link.
 
 ## CMS connection
 
-1. `get_cms_config` shows the current state. Secret values are never returned.
-2. `configure_cms` previews a WordPress, Webflow, Wix, Framer or webhook connection, then saves and
-   tests it after confirmation. Ask the user to type secrets themselves; omit a secret to keep the
-   stored one. Shopify is connected from the Pushrank dashboard only. Saving requires the organisation
-   owner role.
+1. `get_cms_config` shows the current state.
+2. A new connection is created in the Pushrank dashboard, never in the chat: give the link.
+3. `configure_cms` previews a change to the settings of an existing WordPress, Webflow, Wix, Framer or
+   webhook connection, then saves and tests it after confirmation. Shopify is configured from the
+   Pushrank dashboard only. Saving requires the organisation owner role.
 
 ## Business profile and editorial context
 
