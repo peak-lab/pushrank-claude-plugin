@@ -12,7 +12,7 @@ and credits.
 
 `get_onboarding_checklist` shows the five steps (site analysis, Google Search Console, website
 connection, 90-day SEO strategy, first content) and the next one. Google Search Console is connected
-from the Pushrank dashboard, not from Claude: give the link.
+from the Pushrank dashboard, not from the chat: give the link.
 
 ## CMS connection
 

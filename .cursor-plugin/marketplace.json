@@ -1,0 +1,12 @@
+{
+  "name": "pushrank",
+  "owner": { "name": "Pushrank", "email": "contact@pushrank.io" },
+  "metadata": { "description": "Official Pushrank plugins for Cursor." },
+  "plugins": [
+    {
+      "name": "pushrank",
+      "source": "plugins/pushrank",
+      "description": "Run your SEO from the agent: Google Search Console opportunities, quality-gated articles, keywords, and CMS publishing."
+    }
+  ]
+}
