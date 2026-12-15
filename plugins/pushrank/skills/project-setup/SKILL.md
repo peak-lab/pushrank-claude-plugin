@@ -1,6 +1,6 @@
 ---
 name: project-setup
-description: Set up or complete a Pushrank project. Use when the user is getting started with Pushrank, asks what is left to configure, wants to connect their CMS, correct their business profile or brand voice, reanalyse a page, or claim the welcome backlink.
+description: Set up or complete a Pushrank project. Use when the user is getting started with Pushrank, asks what is left to configure, wants to connect their CMS, correct their business profile or brand voice, or reanalyse a page.
 ---
 
 # Set up a Pushrank project
@@ -10,9 +10,9 @@ and credits.
 
 ## Onboarding
 
-`get_onboarding_checklist` shows the five steps (site analysis, Google Search Console, website
-connection, 90-day SEO strategy, first content) and the next one. Google Search Console is connected
-from the Pushrank dashboard, not from the chat: give the link.
+`get_onboarding_checklist` shows the four steps (connect the website, complete the company profile,
+publish the first article, connect an AI assistant) and the next one. Google Search Console is
+connected from the Pushrank dashboard, not from the chat: give the link.
 
 ## CMS connection
 
@@ -26,9 +26,16 @@ from the Pushrank dashboard, not from the chat: give the link.
 
 These facts shape every generated article, so keep them accurate.
 
-- `get_business_profile` lists facts with status and provenance. `edit_business_profile` previews a
-  patch, then applies it after confirmation. Pass the `revision` read just before and reuse one
-  idempotency key from preview to apply.
+- `get_business_profile` lists facts with status and provenance, the missing core fields, and
+  whether the project still runs in legacy mode.
+- While it reports legacy mode, `adopt_business_profile` comes first: it confirms the recovered facts,
+  rejects the wrong ones and declares the missing core fields in one change. It cannot be undone.
+- Then change one fact at a time: `declare_business_fact` adds one, `replace_business_fact` overwrites
+  one, `confirm_business_fact` accepts a suggested one, `reject_business_fact` sets one aside (undo with
+  `restore_business_fact`), `withdraw_business_fact` deletes one, and `reorder_business_offers` reorders
+  the offers.
+- Each write previews first, then applies after confirmation. Pass the current profile revision as
+  `expectedRevision` and reuse one idempotency key from preview to apply.
 - `get_editorial_context` returns brand, offer, audience, tone and proofs. `edit_editorial_context`
   previews a diff, then applies it after confirmation.
 
@@ -36,8 +43,3 @@ These facts shape every generated article, so keep them accurate.
 
 `get_page_reanalysis_readiness` reports the credit cost and balance. `reanalyze_page` spends credits:
 state the cost and wait for an explicit yes.
-
-## Welcome backlink
-
-Once the five steps are done, `claim_welcome_gift` in preview first to validate the target page and
-anchor text. Apply with `confirmed: true` only after the user approves both. One gift per organisation.

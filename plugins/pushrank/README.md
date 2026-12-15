@@ -54,4 +54,4 @@ keywords. It never calls Google live and never returns stored CMS secrets. See t
 
 ## Support
 
-support@pushrank.io
+contact@pushrank.io
