@@ -1,6 +1,6 @@
 {
   "name": "pushrank",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Run your SEO from the agent: review Google Search Console opportunities, generate quality-gated articles, manage keywords, and publish to your CMS through your Pushrank account. Articles are written by Pushrank's own pipeline with third-party AI models.",
   "author": { "name": "Pushrank", "email": "contact@pushrank.io" },
   "homepage": "https://pushrank.io",
