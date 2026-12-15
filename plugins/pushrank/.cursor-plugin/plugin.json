@@ -1,12 +1,12 @@
 {
   "name": "pushrank",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Run your SEO from the agent: review Google Search Console opportunities, generate quality-gated articles, manage keywords, and publish to your CMS through your Pushrank account. Articles are written by Pushrank's own pipeline with third-party AI models.",
   "author": { "name": "Pushrank", "email": "contact@pushrank.io" },
   "homepage": "https://pushrank.io",
   "repository": "https://github.com/peak-lab/pushrank-claude-plugin",
   "license": "MIT",
   "keywords": ["seo", "content", "google-search-console", "cms", "marketing"],
-  "logo": ".claude-plugin/icon.png",
+  "logo": "https://pushrank.io/favicon.svg",
   "mcpServers": ".mcp.json"
 }

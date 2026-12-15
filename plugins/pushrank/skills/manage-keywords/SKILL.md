@@ -16,11 +16,16 @@ Answer in the user's language.
 
 ## Change (writes)
 
-`manage_keywords` adds keywords, updates one, or changes statuses in bulk.
+- `add_keywords` adds up to 100 keywords. They are enriched like a keyword added from the dashboard;
+  when the plan or the rate limit does not allow it now, the nightly pass enriches them.
+- `update_keyword` changes the intent, status or priority score of one keyword.
+- `set_keyword_statuses` sets one status (`candidate`, `covered` or `ignored`) on up to 100 keywords.
 
-1. Call it in preview mode and show exactly what will change.
-2. After the user confirms, apply with the same payload and one idempotency key reused from the
-   preview.
+Each one works in two steps:
+
+1. Call it with `mode: preview` and show exactly what will change.
+2. After the user confirms, call it again with `mode: apply`, `confirmed: true`, the same payload and
+   one idempotency key reused from the preview.
 
 Adding keywords never spends provider credits. A missing `mcp:keywords:write` scope means the user must
 reconnect Pushrank and grant it.
